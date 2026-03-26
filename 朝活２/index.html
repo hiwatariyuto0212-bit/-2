@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="朝30分で、1日が整う！『朝活習慣コミュニティ』。毎朝のジャーナリング、瞑想、ストレッチで心と体を整えませんか？">
+  <title>朝活習慣コミュニティ | 1日が整う、人生が変わる朝時間</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Outfit:wght@300;500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <style>
+    /* 追加のインラインスタイル（要素固有のもの） */
+    .story-text {
+      font-size: 1.05rem;
+      margin-bottom: 20px;
+      line-height: 2;
+      color: var(--color-text);
+    }
+
+    .story-text strong {
+      color: var(--color-secondary);
+      background: linear-gradient(transparent 70%, rgba(255, 138, 0, 0.2) 70%);
+    }
+
+    .badge-icon {
+      display: inline-block;
+      background: var(--color-primary-light);
+      color: white;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      text-align: center;
+      line-height: 30px;
+      margin-right: 10px;
+      font-weight: bold;
+    }
+
+    .feature-list {
+      margin-top: 20px;
+    }
+
+    .feature-list li {
+      margin-bottom: 15px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .feature-icon {
+      font-size: 1.5rem;
+      margin-right: 15px;
+      background: #FFF5EA;
+      padding: 10px;
+      border-radius: 10px;
+    }
+
+    .scientific-point {
+      background: #F8FAFC;
+      padding: 25px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      border-left: 4px solid var(--color-secondary);
+    }
+
+    .scientific-point h4 {
+      color: var(--color-secondary);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .conclusion-box {
+      text-align: center;
+      background: linear-gradient(135deg, var(--color-primary-light), var(--color-primary));
+      color: white;
+      padding: 40px;
+      border-radius: 20px;
+      margin-top: 50px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .conclusion-box h3 {
+      font-size: 1.8rem;
+      font-family: var(--font-heading);
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-content">
+      <div class="hero-badge animate-up delay-1">✨ 朝が変わると、1日が変わる ✨</div>
+      <h1 class="hero-title animate-up delay-2">
+        <span class="title-small" style="font-size:1.8rem; font-weight:700; color:var(--color-primary);">☀️ 朝30分で、1日が整う！</span>
+        <br><span style="font-size: 4rem; color:var(--color-secondary); background: linear-gradient(transparent 60%, #F4A273 60%); padding: 0 10px; display: inline-block; text-shadow: 2px 2px 0px #E2E8F0, -2px -2px 0px #E2E8F0, 2px -2px 0px #E2E8F0, -2px 2px 0px #E2E8F0, 0px 2px 0px #E2E8F0, 0px -2px 0px #E2E8F0, 2px 0px 0px #E2E8F0, -2px 0px 0px #E2E8F0;">朝活習慣コミュニティ</span>
+      </h1>
+      <p class="hero-subtitle animate-up delay-3" style="font-size:1.3rem; margin-top:10px;">
+        1日が変わると、人生が変わっていきます。<br>
+        まずは21日間、一緒にやってみませんか？
+      </p>
+
+      <div class="animate-up delay-3" style="margin-top:40px;">
+        <a href="#join" class="btn-primary">
+          参加申込はこちら（公式LINE）
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="m12 5 7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Routine Section -->
+  <section class="section-padding routine-sec">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title"><span>Routine</span>毎朝たった30分で、心と体を整える</h2>
+      </div>
+
+      <div class="routine-grid">
+        <div class="routine-card reveal delay-1">
+          <div class="routine-icon">📝</div>
+          <h3 class="routine-title">1. ジャーナリング</h3>
+          <p class="routine-desc">考えていることを書き出して頭を整理、気持ちをスッキリ。自分の内面と向き合う「書く瞑想」です。</p>
+        </div>
+        <div class="routine-card reveal delay-2">
+          <div class="routine-icon">🧘</div>
+          <h3 class="routine-title">2. 瞑想</h3>
+          <p class="routine-desc">呼吸を整えて、心と自律神経を整え、穏やかな気持ちに。クリアな状態で1日を迎える準備をします。</p>
+        </div>
+        <div class="routine-card reveal delay-3">
+          <div class="routine-icon">🤸</div>
+          <h3 class="routine-title">3. 体操・ストレッチ</h3>
+          <p class="routine-desc">体を動かして血の巡りを良くし、眠っていた体が目覚めます。最後は表情筋もトレーニング。</p>
+        </div>
+      </div>
+
+      <div class="text-center reveal" style="margin-top:50px;">
+        <p style="font-size: 1.25rem; font-weight: 500; color: var(--color-secondary);">
+          この3つを続けることで、<br><strong>「今日もいいスタートが切れた」と思える朝が当たり前になっていきます。</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Target & Guidelines -->
+  <section class="section-padding" style="background: white;">
+    <div class="container split-layout">
+
+      <div class="split-content reveal">
+        <h2 class="section-title" style="text-align:left; margin-bottom: 30px;">
+          <span>Target</span>こんな方におすすめです👇
+        </h2>
+        <ul class="check-list">
+          <li>朝の時間を整えて、1日を前向きにスタートしたい</li>
+          <li>一人だとなかなか続かないから、誰かと一緒に続けたい</li>
+          <li>副業や勉強など、自己投資の時間を作りたい</li>
+          <li>精神的な余裕を持って、日々の仕事に取り組みたい</li>
+        </ul>
+      </div>
+
+      <div class="split-content reveal delay-2">
+        <div class="guidelines-box">
+          <h3 style="color:var(--color-primary); font-family:var(--font-heading); margin-bottom:15px;">📋 参加前にご確認ください
+          </h3>
+          <ul style="font-size:0.95rem; line-height: 1.8;">
+            <li>・<strong>カメラオフ・ミュート</strong>でご参加ください</li>
+            <li>・入退室はお好きなタイミングでOKです</li>
+            <li>・ノートとペンをご用意ください📓</li>
+            <li>・両手両足を伸ばせるスペースを確保してください</li>
+            <li>・身体に無理のない範囲で活動してください</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Story Section -->
+  <section class="section-padding" style="background: #FAFAFA;">
+    <div class="container">
+      <div class="text-center reveal">
+        <h2 class="section-title"><span>Story</span>なぜ、このコミュニティをつくったのか</h2>
+      </div>
+
+      <div class="split-layout">
+        <div class="split-content reveal">
+          <h3 class="split-title">「このままでいいのか」という問い</h3>
+          <p class="story-text">教員という仕事を選んだのは、人の成長に関わりたいという純粋な想いからでした。しかし現実は、想像とは少し違いました。</p>
+          <p class="story-text">
+            授業の準備、部活動、保護者対応。朝6時過ぎに学校に着き、気づけば夜の9時を過ぎている。「時間さえあれば、自分は変われるのに。」そう思いながらも、何も変わらない日々が続いていました。</p>
+
+          <h3 class="split-title" style="margin-top: 40px;">転機は、一冊の本だった</h3>
+          <p class="story-text"><strong>「夜でも昼でもなく、朝を使え。朝の時間は、誰にも奪われない。」</strong></p>
+          <p class="story-text">
+            半信半疑で、翌朝から試してみました。いつもより1時間早く起きて、静かなリビングで本を開く。誰も起きていない。通知も来ない。その静けさの中で、久しぶりに「自分のための時間」を感じました。</p>
+        </div>
+        <div class="split-img reveal delay-2">
+          <img src="images/journaling_desk.png" alt="静かな朝のデスクとノート" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Benefits Section -->
+  <section class="section-padding" style="background: white;">
+    <div class="container split-layout reverse">
+      <div class="split-content reveal">
+        <h2 class="section-title" style="text-align:left;"><span>Benefits</span>朝活が変えた、3つのこと</h2>
+
+        <ul class="feature-list">
+          <li>
+            <div class="feature-icon">⏱️</div>
+            <div>
+              <h4 style="font-size: 1.2rem; color:var(--color-secondary); margin-bottom: 5px;">副業・勉強の時間が、自然と確保できた</h4>
+              <p style="font-size: 0.95rem; color: var(--color-gray);">
+                夜の疲弊した頭と違い、朝は同じ内容でも理解のスピードが明らかに違いました。この朝の時間を使って取り組んだのが、FP（ファイナンシャルプランナー）資格の取得でした。</p>
+            </div>
+          </li>
+          <li>
+            <div class="feature-icon">🌱</div>
+            <div>
+              <h4 style="font-size: 1.2rem; color:var(--color-secondary); margin-bottom: 5px;">精神的な余裕が、1日中続くようになった</h4>
+              <p style="font-size: 0.95rem; color: var(--color-gray);">
+                朝の時点で「今日はもう十分やった」という達成感を持って1日をスタートできるようになりました。心理的な余裕は仕事にも良い影響を与えました。</p>
+            </div>
+          </li>
+          <li>
+            <div class="feature-icon">✨</div>
+            <div>
+              <h4 style="font-size: 1.2rem; color:var(--color-secondary); margin-bottom: 5px;">「自分はやれる」という自己肯定感が育った</h4>
+              <p style="font-size: 0.95rem; color: var(--color-gray);">
+                毎朝起きられた、できたという小さな達成感の積み重ねが、自分への信頼に変わっていき、チャレンジへのハードルが下がりました。</p>
+            </div>
+          </li>
+        </ul>
+
+        <div style="margin-top: 30px; font-weight: 700; color:var(--color-primary); font-size:1.1rem;">
+          ▶︎ 「仕事に追われる毎日」が、「自分から人生を動かせる毎日」へ。
+        </div>
+
+      </div>
+      <div class="split-img reveal delay-2">
+        <img src="images/morning_stretch.png" alt="朝日を浴びてストレッチをする姿" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Evidence Section -->
+  <section class="section-padding" style="background: #F0F4F8;">
+    <div class="container text-center reveal">
+      <h2 class="section-title"><span>Evidence</span>科学が証明している、朝活の効果</h2>
+      <p style="margin-bottom: 40px; color: var(--color-gray);">朝活の効果は単なる精神論ではなく、科学的にも裏付けられています。</p>
+    </div>
+
+    <div class="container" style="max-width: 800px;">
+      <div class="scientific-point reveal delay-1">
+        <h4>🧠 朝は脳のゴールデンタイム</h4>
+        <p>睡眠中、脳は記憶の整理と回復を行います。起床直後の脳は、1日の中で最も情報処理能力が高い状態にあります。集中して取り組むことで、同じ作業でも夜の数倍の効率が出ると言われています。</p>
+      </div>
+
+      <div class="scientific-point reveal delay-1">
+        <h4>✏️ ジャーナリングが頭と心を整える</h4>
+        <p>GoogleやFacebookといった世界トップクラスの企業がリーダーシッププログラムに採用しています。感情を書き出すことで思考が整理され、ストレスが軽減。1日を主体的にスタートできるようになります。</p>
+      </div>
+
+      <div class="scientific-point reveal delay-2">
+        <h4>🧘 瞑想が自律神経を整える・🤸 運動で脳が目覚める</h4>
+        <p>呼吸に意識を向けることで副交感神経が優位になり、自律神経のバランスが整います。また軽い運動でも血流が促進され、ドーパミンやエンドルフィンが分泌され、気分が高揚します。</p>
+      </div>
+
+      <div class="scientific-point reveal delay-2">
+        <h4>📅 習慣は、66日で定着する</h4>
+        <p>
+          新しい習慣が脳に定着するまでに平均66日かかると言われています。最初の21日間が特に重要で、ここを乗り越えることで習慣化の土台ができあがります。<strong>一人では続かない21日間を、一緒に乗り越えましょう。</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile Section -->
+  <section class="section-padding profile-sec">
+    <div class="container">
+      <div class="profile-card reveal">
+        <div class="profile-img" style="overflow:hidden;">
+          <!-- 💡 ご自身の写真を入れる場合は、画像ファイル名を profile.jpg として images フォルダに保存してください -->
+          <img src="images/profile.jpg" alt="樋渡雄登" style="width:100%; height:100%; object-fit:cover; display:block; transform: scale(1.6) translateY(5%);"
+            onerror="this.outerHTML='<span style=\'font-size:5rem\'>👦</span>'">
+        </div>
+        <div class="profile-content">
+          <p
+            style="color: var(--color-primary); font-family:var(--font-en); font-weight:700; letter-spacing:2px; margin-bottom:5px;">
+            INSTRUCTOR</p>
+          <h3 class="profile-name">樋渡 雄登 <span style="font-size:1.1rem; font-weight:400; opacity:0.8;">(ひわたり ゆうと)</span>
+          </h3>
+          <p class="profile-job">FP資格保有 / ウェルネス＆マネーアドバイザー</p>
+          <p style="line-height: 1.8; opacity: 0.9; margin-bottom: 20px;">
+            中学校体育教諭として7年間勤務。<br>
+            非常勤講師×フリーランスを1年経て、2026年4月に独立起業。<br>
+            FP資格を活かし、主に公務員の方に向けて「心とお金の両面で人生を豊かにする」サポートを行っている。
+          </p>
+          <div style="border-left: 3px solid var(--color-primary); padding-left: 20px; font-style: italic;">
+            「変わりたいという気持ちはあるのに、最初の一歩が踏み出せない」という方がとても多いと感じています。その壁を超えるための最初の一歩として、朝の習慣形成から始めてほしい。朝を変えれば、人生が変わる。私と一緒に、朝から習慣を変えていきませんか？
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Info Section -->
+  <section id="join" class="section-padding cta-sec">
+    <div class="container cta-content">
+      <h2 class="cta-title reveal">まずは21日間、一緒にやってみませんか？</h2>
+
+      <div class="reveal delay-1"
+        style="max-width: 600px; margin: 40px auto; background: white; color: var(--color-text); border-radius: 15px; padding: 40px; text-align: left; box-shadow: var(--shadow-lg);">
+        <h3
+          style="text-align: center; color: var(--color-secondary); margin-bottom: 25px; border-bottom: 2px solid #EDF2F7; padding-bottom: 15px;">
+          📌 開催概要</h3>
+
+        <table class="info-table">
+          <tbody>
+            <tr>
+              <th>開催日程</th>
+              <td>
+                <span style="color:var(--color-primary); font-weight:bold;">4/1・4/2 プレオープン</span><br>
+                <strong>4/6(金)〜4/27(金) （21日間）</strong>
+              </td>
+            </tr>
+            <tr>
+              <th>タイムテーブル<br><span style="font-weight:normal; font-size:0.85rem;">(毎朝6:30〜7:00)</span></th>
+              <td>
+                <ul style="font-size: 0.9rem; line-height:1.6;">
+                  <li>6:30〜 ジャーナリング（書く瞑想）</li>
+                  <li>6:40〜 呼吸瞑想</li>
+                  <li>6:50〜 ラジオ体操</li>
+                  <li>6:54〜 ストレッチ＋スクワット</li>
+                  <li>7:00〜 表情筋トレーニング</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <th>開催方法</th>
+              <td>Zoom<br><span style="font-size:0.85rem; color:var(--color-gray);">※参加URLは公式LINEにて共有します</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div style="margin-top: 30px; text-align: center;">
+          <p style="margin-bottom: 15px; font-weight: bold;">📩 参加希望の方は、公式LINEより『参加申込』とメッセージを送信してください！</p>
+          <a href="https://lin.ee/smQp8aa" target="_blank" class="btn-primary" style="width: 100%; padding: 20px;">
+            公式LINEで参加申込をする
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal delay-2">
+        <a href="https://note.com/preview/ndb27c5273e4a?prev_access_key=061ff68e67690f083322557691d84aac"
+          target="_blank" class="note-link">
+          📝
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 朝活習慣コミュニティ by 樋渡 雄登. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>
